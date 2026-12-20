@@ -33,7 +33,7 @@ Hook banner rules: maximum 7 words, uppercase, readable in the first
 ## Caption block
 
 ```text
-<One-line hook or payoff tease, no spoiler of the ending.>
+#ad <One-line hook or payoff tease, no spoiler of the ending.>
 Source: <Creator/Brand> — <original title> <original link>
 <required mention> <required hashtags, niche first, 3-5 total>
 <required link, if the brief asks for it in the caption>
@@ -41,9 +41,10 @@ Source: <Creator/Brand> — <original title> <original link>
 
 - Exact credit/hashtag/mention/link from the brief, character for
   character; verify with `campaign_check.py caption`.
-- Disclosure when the brief or platform requires it: `#ad` and/or the
-  platform's paid-partnership label, plus the on-screen disclosure text
-  if the brief specifies one.
+- Disclosure for paid campaigns, always: caption starts with `#ad`,
+  on-screen "Paid partnership with <brand>" in the opening seconds, and
+  the platform's paid-partnership label. See
+  `disclosure-ledger-proof.md`.
 - No #fyp-style spam tags; niche tags that match the pillar.
 
 ## Pinned comment

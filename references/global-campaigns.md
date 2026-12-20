@@ -23,7 +23,9 @@ page and record it in the registry (`campaign-platforms.md`).
   and withheld payout; minimum age 18.
 - Workflow consequence: prepare the full post package and submission text
   before posting, post, then submit immediately and compute the deadline
-  with `campaign_check.py deadline`.
+  with `campaign_check.py deadline`. Disclose the paid partnership on
+  screen, caption-first (`#ad`) and via the platform label, and record
+  the post in the submission ledger (see `disclosure-ledger-proof.md`).
 
 ## Clipping.net (CLIPPING)
 

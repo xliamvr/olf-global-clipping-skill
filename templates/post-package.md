@@ -27,4 +27,6 @@
 - [ ] campaign_check.py caption PASS
 - [ ] QA gate PASS, start/middle/end frames inspected
 - [ ] Archive entry added (anti-duplicate)
-- [ ] Disclosure / paid-partnership label applied if required
+- [ ] Submission ledger entry added; status updated after submitting
+- [ ] Disclosure: on screen + `#ad` first in caption + platform label
+- [ ] Proof: submission screenshot saved; analytics snapshots scheduled

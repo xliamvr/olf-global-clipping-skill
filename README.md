@@ -26,8 +26,13 @@ brief — never from local-platform habits.
   validated by code (`campaign_check.py`) — duration band, required
   hashtag/mention/link/credit, watermark, disclosure, exclusivity and
   the submit deadline are checked before and after posting.
-- **Anti-duplicate archive**: the same moment is never clipped twice for
-  the same account, across campaigns and platforms.
+- **Disclosure by default**: paid campaign clips disclose on screen, at
+  the start of the caption (`#ad`), and via the platform label.
+- **Anti-duplicate archive + submission ledger**: the same moment is
+  never clipped twice for the same account, a post is never submitted
+  twice across campaigns, and dated proof snapshots are kept per post.
+- **Earnings estimates** from the brief's own rate/cap/minimum/fee,
+  labelled as estimates, never promised income.
 - **Cover, PART series, platform variants, QA gate** (resolution,
   loudness, black/frozen frames, contact sheet).
 - **Post-ready package**: title, English caption with exact campaign
@@ -63,6 +68,8 @@ scripts/make_captions.py          word timestamps -> ASS captions + hook banner
 scripts/render_clip.py            1080x1920 render: crop/blur/stack/follow
 scripts/campaign_check.py         brief checklist, caption check, submit deadline
 scripts/clip_archive.py           anti-duplicate archive
+scripts/submission_ledger.py      submission ledger + proof snapshots
+scripts/earnings_estimate.py      payout estimate from brief numbers
 scripts/make_cover.py             cover frame + title + series label
 scripts/split_series.py           PART 1/2/3 split at sentence gaps
 scripts/export_variants.py        1:1 / 16:9 / status variants
@@ -73,6 +80,7 @@ references/genre-playbooks.md     per-genre moment/layout/hook rules
 references/hook-caption-templates.md  English hook, caption, subtitle templates
 references/platform-specs.md      TikTok / Shorts / Reels / X formats + safe zones
 references/environment-check.md   region, timezone, locale and IP-leak checks
+references/disclosure-ledger-proof.md  paid disclosure, ledger, proof, earnings
 references/ATTRIBUTION.md         concept credits
 templates/campaign-brief-intake.md    fill-in brief intake
 templates/post-package.md             ready-to-post package template

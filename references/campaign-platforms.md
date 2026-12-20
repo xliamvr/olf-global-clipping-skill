@@ -34,8 +34,9 @@ provides) before rendering. Campaign rules override every default.
 3. Turn the brief into `campaign.json`, validate with
    `campaign_check.py check`, render to the checklist.
 4. QC against the brief line by line, then `campaign_check.py caption`.
-5. Archive the clip (source, timestamps, campaign, account) so the same
-   moment is never submitted twice, on any platform.
+5. Archive the clip (source, timestamps, campaign, account) and record
+   the post in the submission ledger, so the same moment/post is never
+   submitted twice, on any platform. Keep proof snapshots per post.
 6. Deliver the post package with submission text ready; if there is a
    submit window, compute the deadline the moment the clip is posted.
 

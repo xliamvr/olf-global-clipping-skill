@@ -15,7 +15,9 @@
   `references/campaign-platforms.md` for the per-campaign registry,
   `references/genre-playbooks.md` for per-genre rules,
   `references/hook-caption-templates.md` for English templates,
-  `references/platform-specs.md` for formats/safe zones, and
+  `references/platform-specs.md` for formats/safe zones,
+  `references/disclosure-ledger-proof.md` for paid disclosure, the
+  submission ledger, proof and earnings, and
   `references/environment-check.md` before any research/upload session.
   Never invent a platform's rules; fill the registry from the actual brief.
 
@@ -55,11 +57,19 @@ python3 scripts/campaign_check.py deadline campaign.json --posted "2026-12-20 19
   submitted within minutes of posting). If the brief has one, the post
   package and submission text are prepared BEFORE posting, never after.
 - Before rendering, check the archive so the same moment is never clipped
-  twice for the account, even across platforms; add every finished clip:
+  twice for the account, even across platforms; add every finished clip.
+  After posting, record the post in the submission ledger (one ledger for
+  every campaign) and update it through submitted/approved/paid; the
+  ledger refuses duplicate submissions, re-posted moments and identical
+  files. Keep dated proof snapshots per post. See
+  `references/disclosure-ledger-proof.md`.
 
 ```text
 python3 scripts/clip_archive.py check clips-archive.jsonl <source_id> START END "clip title"
 python3 scripts/clip_archive.py add clips-archive.jsonl <source_id> START END "clip title" --campaign Whop --account <account>
+python3 scripts/submission_ledger.py add --ledger ledger.json --url <post-url> --campaign Whop --account <account> --platform TikTok --source-id <source_id> --start START --end END --file clip.mp4
+python3 scripts/submission_ledger.py proof --ledger ledger.json --url <post-url> --views N --collected-at "2026-12-22 19:05"
+python3 scripts/earnings_estimate.py --views N --campaign-json campaign.json
 ```
 
 ## Intake
@@ -185,11 +195,16 @@ python3 scripts/render_clip.py source.mp4 START END out.mp4 --mode crop --captio
 - `--mode follow`: 9:16 crop that follows the face. Needs OpenCV in the
   clipper venv; without it the script errors honestly — fall back to
   stack/crop, never claim tracking that did not happen.
-- Campaign overlays only when the brief asks: `--watermark "TEXT"` or
-  `--watermark-logo logo.png`, `--disclosure "TEXT" --disclosure-secs 4`.
-  For paid global campaigns, follow the brief AND the platform's ad
-  disclosure rules (for example `#ad` / paid-partnership labelling where
-  required); when in doubt, disclose.
+- Watermark only when the brief asks: `--watermark "TEXT"` or
+  `--watermark-logo logo.png`.
+- Disclosure is a default for paid global campaigns, in three places:
+  on screen at the start (`--disclosure "Paid partnership with <brand>"
+  --disclosure-secs 4` or the brief's exact wording), `#ad` first in the
+  caption, and the platform's paid-partnership/branded-content label.
+  Only the operator's own unpaid content skips it. If a brief asks to
+  hide the disclosure, flag the conflict to Liam and keep it in place;
+  never quietly remove it. Full rules:
+  `references/disclosure-ledger-proof.md`.
 - The renderer re-encodes (frame-accurate cuts), outputs 1080x1920
   H.264 + AAC, loudness-normalized to about -14 LUFS, faststart enabled.
 

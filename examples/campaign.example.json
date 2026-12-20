@@ -1,1 +1,32 @@
-{"accounts":["@example.clips"],"brand":"Example Brand","credit_line":"Source: Example Brand Official","disclosure":"Paid partnership","duration_max":60,"duration_min":20,"exclusive":false,"platform":"Whop / Content Rewards","required_hashtags":["#examplebrand","#clipcampaign"],"required_links":["https://example.com/campaign"],"required_mentions":["@examplebrand"],"submit_deadline_minutes":30,"timezone":"America/New_York","watermark":null}
+{
+  "accounts": [
+    "@example.clips"
+  ],
+  "brand": "Example Brand",
+  "credit_line": "Source: Example Brand Official",
+  "disclosure": "Paid partnership with Example Brand",
+  "duration_max": 60,
+  "duration_min": 20,
+  "exclusive": false,
+  "platform": "Whop / Content Rewards",
+  "required_hashtags": [
+    "#examplebrand",
+    "#clipcampaign"
+  ],
+  "required_links": [
+    "https://example.com/campaign"
+  ],
+  "required_mentions": [
+    "@examplebrand"
+  ],
+  "submit_deadline_minutes": 30,
+  "timezone": "America/New_York",
+  "watermark": null,
+  "payout_rate": 1,
+  "payout_per_views": 1000,
+  "payout_cap": 250,
+  "minimum_payout": 10,
+  "minimum_views": 2000,
+  "platform_fee_percent": 10,
+  "flat_fee": 0
+}

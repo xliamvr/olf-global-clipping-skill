@@ -55,8 +55,13 @@ Concepts adapted, code rewritten from scratch:
   caption checks, watermark/disclosure overlays, submit-deadline
   arithmetic. Its WoopSocial posting and mandatory FTC-style disclosure
   were NOT imported into the local edition: posting stays manual. In this
-global edition, disclosure follows the campaign brief and the platform's
-ad-disclosure rules.
+global edition, its paid-campaign disclosure discipline (on screen,
+caption-first `#ad`, platform label), submission ledger/proof and
+earnings-estimate concepts were adapted for international campaigns and
+re-implemented originally in `scripts/submission_ledger.py` and
+`scripts/earnings_estimate.py`; no code was copied. Its WoopSocial
+posting automation was NOT imported: posting and submission stay manual
+and inside the operator's own accounts.
 - stream-clips (zip shared via Google Drive, NO license file inside) —
   concept only: facecam-over-gameplay stack layout, face-following crop,
   loudness-spike and chat-replay-density moment signals. No code or text
