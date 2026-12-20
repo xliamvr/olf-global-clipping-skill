@@ -1,0 +1,1 @@
+[{"end":158,"id":"moment-1","signals":{"clarity":8,"comments":8,"emotion":7,"heatmap":9,"hook":9,"payoff":8,"standalone":9},"start":120,"title":"Strong hook, heatmap peak"},{"end":345,"id":"moment-2","penalties":{"needs_context":2},"signals":{"clarity":8,"comments":6,"emotion":6,"hook":7,"payoff":8,"standalone":7},"start":300,"title":"No heatmap, judged from transcript"}]
