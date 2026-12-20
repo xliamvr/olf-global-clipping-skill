@@ -1,6 +1,6 @@
 # Campaign platforms — registry template (global)
 
-ORPHEUS's global unit clips on international campaign platforms such as
+HERMES's global unit clips on international campaign platforms such as
 Whop / Content Rewards and Clipping.net. Rules differ per campaign and
 change; never invent them from memory. For every campaign, fill this
 registry from the actual brief (campaign page, screenshot or text Liam

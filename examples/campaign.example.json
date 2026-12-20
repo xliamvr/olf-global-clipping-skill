@@ -20,7 +20,7 @@
     "@examplebrand"
   ],
   "submit_deadline_minutes": 30,
-  "timezone": "America/New_York",
+  "timezone": "America/Los_Angeles",
   "watermark": null,
   "payout_rate": 1,
   "payout_per_views": 1000,

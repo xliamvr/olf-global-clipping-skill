@@ -11,14 +11,18 @@ eligibility, payout and identity checks use the operator's real details.
 
 | Profile | Dedicated proxy region | Custom timezone | Locale |
 | --- | --- | --- | --- |
-| US (default) | United States | America/New_York | English (US), en-US |
+| US West (HERMES current) | United States (West) | America/Los_Angeles | English (US), en-US |
+| US East | United States (East) | America/New_York | English (US), en-US |
 | UK | United Kingdom | Europe/London | English (UK), en-GB |
 
 - US proxy + London timezone, or UK proxy + en-US + New York clock, are
   mismatches. Choose the profile that matches the account's campaign
   market and keep it stable; do not hop regions between sessions.
-- If the proxy city is known and is not on the US East Coast, set the
-  timezone to that city's zone instead of forcing New York.
+- The timezone follows the observed proxy city, not the other way
+  round: a California exit means America/Los_Angeles, an East Coast
+  exit means America/New_York. Do not force New York onto a West Coast
+  exit, and do not change the profile between sessions without
+  re-verifying the whole checklist.
 
 ## Verify in the SAME browser that will be used
 
@@ -30,8 +34,9 @@ different browser, and record the observed values:
    Record IP, country, region/state, city, ISP/ASN and usage type.
    Pass = country matches the chosen profile.
 2. **Timezone**: the IP page and browserleaks.com/javascript show the
-   browser timezone. Pass = America/New_York (US) or Europe/London (UK),
-   matching the exit IP's location.
+   browser timezone. Pass = the timezone of the exit IP's city (for example
+   America/Los_Angeles for a California exit, America/New_York for an
+   East Coast exit, Europe/London for a UK exit).
 3. **Language/locale**: Accept-Language / navigator.languages.
    Pass = en-US first (US profile) or en-GB first (UK profile).
 4. **WebRTC leak**: browserleaks.com/webrtc. Pass = public IP is empty

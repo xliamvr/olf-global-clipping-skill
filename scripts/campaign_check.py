@@ -22,7 +22,7 @@ campaign.json shape (see examples/campaign.example.json):
     "disclosure": "Paid partnership",   // or null; only if brief asks
     "exclusive": true,
     "submit_deadline_minutes": 30,     // after posting; or null
-    "timezone": "America/New_York"
+    "timezone": "America/Los_Angeles"
   }
 
 Usage:
@@ -92,7 +92,7 @@ def validate(c: dict) -> tuple[list[str], list[str]]:
     deadline = c.get("submit_deadline_minutes")
     if deadline is not None and (not isinstance(deadline, (int, float)) or deadline <= 0):
         errors.append("submit_deadline_minutes must be a positive number of minutes or null")
-    tz = c.get("timezone", "America/New_York")
+    tz = c.get("timezone", "America/Los_Angeles")
     try:
         ZoneInfo(str(tz))
     except (ZoneInfoNotFoundError, ValueError):
@@ -203,7 +203,7 @@ def cmd_deadline(args) -> int:
         print("error: this campaign has no submit_deadline_minutes in the brief",
               file=sys.stderr)
         return 1
-    tz = ZoneInfo(str(c.get("timezone", "America/New_York")))
+    tz = ZoneInfo(str(c.get("timezone", "America/Los_Angeles")))
     posted = None
     for fmt in ("%Y-%m-%d %H:%M", "%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M"):
         try:

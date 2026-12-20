@@ -1,6 +1,6 @@
 # OLF Global Clipping Skill
 
-Olympus Forge's global-market clipping skill for ORPHEUS: turn long-form
+Olympus Forge's global-market clipping skill for HERMES: turn long-form
 podcasts, streams, creator videos, game VODs, film/series campaign footage
 and fact content into vertical 9:16 clips for **TikTok, YouTube Shorts,
 Instagram Reels and X**, packaged for international clipping campaigns

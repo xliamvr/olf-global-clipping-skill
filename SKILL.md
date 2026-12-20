@@ -1,4 +1,4 @@
-# OLF Global Clipping (ORPHEUS)
+# OLF Global Clipping (HERMES)
 
 - Use this skill for international clipping work: turning long podcasts,
   streams, creator videos, game VODs, campaign film/series footage or
@@ -256,8 +256,9 @@ Before a research or upload session on a global platform, run the checks
 in `references/environment-check.md` in the SAME browser profile that will
 be used: exit IP country/city, timezone, locale/language, WebRTC/DNS/IPv6
 leak checks, geolocation permission off. One consistent profile per
-account (US: America/New_York + en-US, or UK: Europe/London + en-GB —
-never mix). Report the observed values; never claim a check that was not
+account (US West: America/Los_Angeles + en-US, US East:
+America/New_York + en-US, or UK: Europe/London + en-GB — never mix,
+and the timezone follows the observed proxy city). Report the observed values; never claim a check that was not
 run in that account's own browser. Controlling the account from a phone
 chat does not route the platform through the phone, but opening the
 platform app/browser on the phone itself does use the phone's local
